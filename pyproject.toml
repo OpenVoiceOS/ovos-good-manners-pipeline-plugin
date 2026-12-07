@@ -21,7 +21,7 @@ classifiers = [
     "Topic :: Multimedia :: Sound/Audio :: Speech",
 ]
 dependencies = [
-    "ovos-plugin-manager>=2.0.0,<3.0.0",
+    "ovos-plugin-manager>=2.0.0,<4.0.0",
     "ovos-workshop>=7.0.0,<10.0.0",
     "ovos-bus-client>=1.0.0,<3.0.0",
     "ovos-utils>=0.8.0,<1.0.0",

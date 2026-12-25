@@ -97,7 +97,7 @@ The `none` rows hold ordinary requests and look-alike words that must not get a 
 
 - Cristian Danescu-Niculescu-Mizil, Moritz Sudhof, Dan Jurafsky, Jure Leskovec and Christopher Potts (2013).
   A computational approach to politeness with application to social factors.
-  Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics, pages 250-259.
+  Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics, pages 250-259. arXiv:1306.6078.
 
 ---
 

@@ -86,9 +86,9 @@ A client that sends its own `session.pipeline`, for example a HiveMind satellite
 
 ## Credits
 
-- [JarbasAl](https://github.com/JarbasAl) wrote the original Mycroft skill in 2018.
+- [JarbasAl](https://github.com/JarbasAl), author of the original Mycroft skill.
 - [gras64](https://github.com/gras64), German translation.
-- [andlo](https://github.com/andlo).
+- [andlo](https://github.com/andlo), pipeline plugin, word lists and test corpus.
 - Word lists: [dsojevic/profanity-list](https://github.com/randolf/profanity-list) (MIT) and [LDNOOBW](https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words) (CC-BY-4.0, by Shutterstock).
 
 ## License

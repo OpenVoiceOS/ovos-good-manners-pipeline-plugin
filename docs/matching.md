@@ -35,8 +35,10 @@ Each row is also a row of the test corpus in [`tests/golden/`](../tests/golden/)
 - The plugin reads the first transcription of each utterance.
 - It uses the word lists of the language of the utterance.
 - A match ignores letter case and covers whole words. A list entry can be a phrase of several words.
-- When two entries start at the same place, the longer entry wins.
+- When two entries of the same list start at the same place, the longer entry wins.
 - A word that starts with an entry of `foul_prefixes.voc` is foul language. This finds compounds such as `lortebil`.
+- The plugin searches the prefix list separately. A listed phrase that contains such a word also gives that word.
+  For example, `shit head` gives `shit head` and `shit`. The reply then names both.
 - A slur wins over foul language, and foul language wins over a polite phrase.
 - The plugin counts a repeated word one time.
 

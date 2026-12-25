@@ -57,4 +57,6 @@ python3 docs/check_examples.py
 ## Release
 
 A merged pull request to `dev` publishes a prerelease (`release_workflow.yml`).
+A pull request that changes only documentation publishes none.
+Documentation here means Markdown and images in `docs/`, and Markdown files in the root except `CHANGELOG.md` and `LICENSE.md`.
 Do not edit `version.py` or `CHANGELOG.md` by hand.

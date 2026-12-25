@@ -113,6 +113,10 @@ listed = set(lines_of("en-us", "foul_language.voc") + lines_of("en-us", "slurs.v
 matching = (ROOT / "docs/matching.md").read_text(encoding="utf-8")
 left_out = re.search(r"words of ordinary questions, such as (.*)\.$", matching, re.M)
 same("left-out words found in the en-us lists", sorted(listed & set(ticked(left_out.group(1)))), [])
+phrase, word = re.search(r"`([^`]*)` gives `\1` and `([^`]*)`", matching).groups()
+same(f"phrase '{phrase}' and its prefix '{word}' are in the en-us lists",
+     (phrase in lines_of("en-us", "foul_language.voc"),
+      phrase.startswith(word) and word in lines_of("en-us", "foul_prefixes.voc")), (True, True))
 
 # replies.md: dialog lines and bus messages
 for name, lines in table("docs/replies.md", "| Dialog | Lines |"):

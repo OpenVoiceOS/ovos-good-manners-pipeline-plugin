@@ -29,6 +29,7 @@ This page says which languages work and how to change their word lists.
 | en-US | `en-us` | Supported |
 
 For a language without support, the plugin says nothing.
+[Issue 12](https://github.com/OpenVoiceOS/ovos-good-manners-pipeline-plugin/issues/12) tracks word lists for more languages, for example `nl`, `fr`, `es` and `it`.
 
 `ovos-workshop` selects the locale folder for a language tag.
 A regional tag such as `en-GB` or `de-AT` uses the folder of the same language.
@@ -91,6 +92,12 @@ They mix ethnic slurs with ordinary words and search terms.
 
 `expect` is `none`, `polite`, `foul` or `slur`.
 The `none` rows hold ordinary requests and look-alike words that must not get a reply.
+
+## References
+
+- Cristian Danescu-Niculescu-Mizil, Moritz Sudhof, Dan Jurafsky, Jure Leskovec and Christopher Potts (2013).
+  A computational approach to politeness with application to social factors.
+  Proceedings of the 51st Annual Meeting of the Association for Computational Linguistics, pages 250-259.
 
 ---
 
